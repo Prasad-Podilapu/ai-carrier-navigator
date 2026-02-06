@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload Resume</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo">AI Career Navigator</div>
+  <a href="index.html" class="upload-link">← Back to Home</a>
+</header>
+
+<section class="cta-section">
+  <div class="cta-box">
+    <h2>Upload Your Resume</h2>
+    <p>Get instant AI-powered career insights</p>
+  </div>
+</section>
+
+<section class="upload-section">
+  <div class="upload-box">
+    <h2>Select Resume File</h2>
+    <p class="upload-formats">Supported formats: PDF, DOCX, TXT</p>
+
+    <form id="resumeForm">
+
+      <!-- Resume Upload -->
+      <div id="drop-area" class="upload-drop">
+        <div style="font-size:2rem;">⬆️</div>
+        <div><strong>Drag and drop your resume here</strong></div>
+        <div>or</div>
+        <button type="button" class="btn browse-btn">Browse Files</button>
+        <input type="file" id="resume-upload" accept=".pdf,.doc,.docx,.txt">
+      </div>
+
+      <!-- Job Description -->
+      <div class="job-desc-box">
+        <h3 id="job">Paste Job Description </h3>
+        <p class="upload-formats">
+          Add the job you’re targeting for better AI matching
+        </p>
+
+        <textarea
+          id="job-description"
+          name="jobDescription"
+          rows="8"
+          placeholder="Paste the full job description here..."
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn analyze-btn">
+        Analyze Resume
+      </button>
+
+    </form>
+
+    <p class="upload-note">
+      Note: Your resume and job description will be analyzed using AI to provide
+      personalized career insights, skill gap identification, ATS
